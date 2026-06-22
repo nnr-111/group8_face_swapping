@@ -1,13 +1,43 @@
+﻿# Python
 __pycache__/
 *.pyc
-*.pt
-*.pth
-*.onnx
-*.tar
-*.ckpt
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Outputs
 outputs/
 runs/
+results/
+result/
+local_demo_runs/
+demo_runs/
+
+# External dependencies, datasets, and pretrained models
+external/
+data/
+datasets/
 checkpoints/
 weights/
-data/
+pretrained/
+models/
+*.pt
+*.pth
+*.tar
+*.ckpt
+*.onnx
+*.bin
+*.safetensors
+
+# Large media
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# OS / editor
 .DS_Store
+.vscode/
+.idea/
